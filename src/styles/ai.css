@@ -1,0 +1,293 @@
+.ai-solutions-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.ai-solutions-section:before {
+  content: '';
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  left: -260px;
+  top: 60px;
+  border-radius: 50%;
+  background: rgba(23, 105, 255, .09);
+  filter: blur(70px);
+  pointer-events: none;
+}
+
+.ai-solutions-section .service-card {
+  min-height: 250px;
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 85% 85%, rgba(124, 58, 237, .18), transparent 35%),
+    linear-gradient(145deg, rgba(17, 44, 88, .92), rgba(7, 20, 46, .94));
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.ai-solutions-section .service-card:hover {
+  border-color: rgba(0, 200, 255, .42);
+  box-shadow: 0 18px 45px rgba(0, 8, 32, .35), inset 0 1px rgba(255, 255, 255, .04);
+}
+
+.ai-solutions-section .service-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(23, 105, 255, .24), rgba(0, 200, 255, .12));
+  border: 1px solid rgba(87, 180, 255, .18);
+  color: #66ddff;
+  box-shadow: 0 10px 28px rgba(23, 105, 255, .12);
+}
+
+.ai-analytics-section {
+  position: relative;
+  overflow: hidden;
+  border-block: 1px solid var(--line);
+  background:
+    radial-gradient(circle at 78% 50%, rgba(85, 56, 202, .24), transparent 27%),
+    linear-gradient(135deg, #091832, #0b1836 55%, #11163a);
+}
+
+.ai-analytics-layout {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 55px;
+  align-items: center;
+  min-height: 520px;
+}
+
+.ai-analytics-layout h2 {
+  margin: 18px 0;
+  font-size: clamp(38px, 4.5vw, 58px);
+}
+
+.ai-analytics-layout > div:first-child > p {
+  max-width: 520px;
+  font-size: 13px;
+  line-height: 1.9;
+  color: #aab8d4;
+}
+
+.ai-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 28px 0;
+}
+
+.ai-metrics div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 14px;
+  border: 1px solid rgba(145, 176, 232, .14);
+  border-radius: 10px;
+  background: rgba(11, 31, 66, .7);
+}
+
+.ai-metrics strong {
+  color: #78ddff;
+  font: 700 20px var(--display);
+}
+
+.ai-metrics span {
+  color: #98a8c7;
+  font-size: 9px;
+}
+
+.ai-analytics {
+  position: relative;
+  height: 430px;
+  border: 1px solid rgba(120, 174, 232, .16);
+  border-radius: 24px;
+  background:
+    linear-gradient(rgba(128, 178, 239, .055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(128, 178, 239, .055) 1px, transparent 1px),
+    radial-gradient(circle at center, rgba(23, 105, 255, .16), transparent 48%);
+  background-size: 32px 32px, 32px 32px, auto;
+  box-shadow: 0 30px 80px rgba(0, 5, 24, .36);
+  overflow: hidden;
+  perspective: 800px;
+}
+
+.ai-core {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 3;
+  width: 126px;
+  height: 126px;
+  margin: -63px 0 0 -63px;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 3px;
+  border: 1px solid rgba(102, 221, 255, .38);
+  border-radius: 50%;
+  color: #73ddff;
+  background: radial-gradient(circle, rgba(36, 115, 222, .32), rgba(7, 21, 47, .92) 68%);
+  box-shadow: 0 0 45px rgba(23, 105, 255, .25), inset 0 0 30px rgba(0, 200, 255, .08);
+  animation: aiCorePulse 3s ease-in-out infinite;
+}
+
+.ai-core span {
+  color: #fff;
+  font: 700 10px var(--mono);
+  letter-spacing: .12em;
+}
+
+.ai-core small,
+.ai-node small {
+  color: #98a8c7;
+  font-size: 9px;
+}
+
+.ai-orbital {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  border: 1px solid rgba(102, 221, 255, .22);
+  border-radius: 50%;
+  transform: translate(-50%, -50%) rotateX(62deg);
+}
+
+.ai-orbital-a {
+  width: 270px;
+  height: 270px;
+  animation: aiOrbit 12s linear infinite;
+}
+
+.ai-orbital-b {
+  width: 360px;
+  height: 360px;
+  border-color: rgba(167, 139, 250, .18);
+  transform: translate(-50%, -50%) rotateX(62deg) rotateZ(38deg);
+  animation: aiOrbitReverse 18s linear infinite;
+}
+
+.ai-node {
+  position: absolute;
+  z-index: 4;
+  min-width: 104px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px;
+  border: 1px solid rgba(102, 221, 255, .2);
+  border-radius: 9px;
+  color: #dcecff;
+  background: rgba(8, 25, 55, .92);
+  box-shadow: 0 12px 28px rgba(0, 5, 24, .34);
+  font-size: 10px;
+}
+
+.node-a { left: 8%; top: 18%; }
+.node-b { right: 7%; top: 22%; }
+.node-c { right: 12%; bottom: 17%; }
+
+.ai-bars {
+  position: absolute;
+  left: 8%;
+  bottom: 8%;
+  width: 150px;
+  height: 82px;
+  display: flex;
+  align-items: end;
+  gap: 7px;
+  padding: 10px;
+  border: 1px solid rgba(145, 176, 232, .12);
+  border-radius: 10px;
+  background: rgba(7, 21, 47, .72);
+}
+
+.ai-bars i {
+  flex: 1;
+  min-width: 7px;
+  border-radius: 3px 3px 1px 1px;
+  background: linear-gradient(180deg, #00c8ff, #1769ff);
+  box-shadow: 0 0 12px rgba(0, 200, 255, .2);
+  animation: aiBar 2.8s ease-in-out infinite alternate;
+}
+
+.ai-bars i:nth-child(2n) { animation-delay: -.8s; }
+.ai-bars i:nth-child(3n) { animation-delay: -1.4s; }
+
+.ai-pulse {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  left: 31%;
+  top: 29%;
+  border-radius: 50%;
+  background: #a78bfa;
+  box-shadow: 0 0 18px #7c3aed;
+  animation: aiNodePulse 2s ease-in-out infinite;
+}
+
+@keyframes aiCorePulse {
+  50% { transform: scale(1.04); box-shadow: 0 0 60px rgba(23, 105, 255, .38), inset 0 0 36px rgba(0, 200, 255, .12); }
+}
+
+@keyframes aiOrbit {
+  to { transform: translate(-50%, -50%) rotateX(62deg) rotateZ(360deg); }
+}
+
+@keyframes aiOrbitReverse {
+  to { transform: translate(-50%, -50%) rotateX(62deg) rotateZ(-322deg); }
+}
+
+@keyframes aiBar {
+  50% { filter: brightness(1.25); transform: scaleY(.82); transform-origin: bottom; }
+}
+
+@keyframes aiNodePulse {
+  50% { transform: scale(.55); opacity: .55; }
+}
+
+@media (max-width: 1050px) {
+  .ai-analytics-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-analytics {
+    max-width: 680px;
+    width: 100%;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 780px) {
+  .ai-solutions-section .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-analytics-layout {
+    min-height: auto;
+  }
+
+  .ai-metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ai-analytics {
+    height: 360px;
+  }
+
+  .ai-node {
+    min-width: 90px;
+  }
+
+  .node-c {
+    right: 5%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-core,
+  .ai-orbital,
+  .ai-bars i,
+  .ai-pulse {
+    animation: none;
+  }
+}
